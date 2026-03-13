@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="x-uipath-initial-diagram" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="UiPath Studio Web (https://uipath.com)" exporterVersion="de71bb21">
+  <bpmn:process id="Process_1" name="Process" isExecutable="false">
+    <bpmn:extensionElements>
+      <uipath:migrationVersion version="11.5" />
+    </bpmn:extensionElements>
+    <bpmn:startEvent id="Event_start" name="Start event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="0d4a1ee7-263a-484b-ac9d-10a8575064b7" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_Event_start-Gateway_FHVsJG</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:exclusiveGateway id="Gateway_FHVsJG">
+      <bpmn:incoming>edge_Event_start-Gateway_FHVsJG</bpmn:incoming>
+      <bpmn:outgoing>edge_Gateway_FHVsJG-Event_2eFE6w</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="Event_2eFE6w">
+      <bpmn:incoming>edge_Gateway_FHVsJG-Event_2eFE6w</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="edge_Event_start-Gateway_FHVsJG" sourceRef="Event_start" targetRef="Gateway_FHVsJG" />
+    <bpmn:sequenceFlow id="edge_Gateway_FHVsJG-Event_2eFE6w" sourceRef="Gateway_FHVsJG" targetRef="Event_2eFE6w" />
+    <bpmn:association id="edge_Gateway_FHVsJG-Text_NbehQB" sourceRef="Gateway_FHVsJG" targetRef="Text_NbehQB" />
+    <bpmn:textAnnotation id="Text_NbehQB" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Event_start" bpmnElement="Event_start">
+        <dc:Bounds x="179" y="197" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="179" y="238" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Gateway_FHVsJG" bpmnElement="Gateway_FHVsJG">
+        <dc:Bounds x="263" y="190" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="263" y="245" width="50" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_2eFE6w" bpmnElement="Event_2eFE6w">
+        <dc:Bounds x="361" y="197" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="361" y="238" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Text_NbehQB" bpmnElement="Text_NbehQB">
+        <dc:Bounds x="361" y="79" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="361" y="164" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Event_start-Gateway_FHVsJG" bpmnElement="edge_Event_start-Gateway_FHVsJG">
+        <di:waypoint x="215" y="215" />
+        <di:waypoint x="263" y="215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Gateway_FHVsJG-Event_2eFE6w" bpmnElement="edge_Gateway_FHVsJG-Event_2eFE6w">
+        <di:waypoint x="313" y="215" />
+        <di:waypoint x="361" y="215" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Gateway_FHVsJG-Text_NbehQB" bpmnElement="edge_Gateway_FHVsJG-Text_NbehQB">
+        <di:waypoint x="313" y="195.4878048780488" />
+        <di:waypoint x="361" y="158.02439024390242" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>
