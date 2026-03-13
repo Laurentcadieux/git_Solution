@@ -1,0 +1,9 @@
+{
+  "repositoryUrl": "https://github.com/Laurentcadieux/git_Solution.git",
+  "connections": {
+    "ecaf1473-a164-42f7-8945-0711e1cfa926-bd829329-42ff-40aa-96dc-95a78168275a": {
+      "id": "772b14b0-3827-4bfe-b866-67fd127eac0f",
+      "connectorKey": "uipath-microsoft-github"
+    }
+  }
+}
